@@ -1,5 +1,11 @@
 # List of useful pages
 
+## Beyond the tutorial
+
+### [Creating and using custom expectations)(https://github.com/iain-peddie/well-behaved-python/wiki/Creating-and-using-custom-expectations)
+
+This explains how to create a custom expectations class and use it in the standard syntax of expect(myType).myExpectationMethod()
+
 ## Design decisions
 
 This section contains pages which explain the motivation behind several choices that have been made, and hopefully will makes some decisions and changes more clear
