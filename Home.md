@@ -20,4 +20,6 @@ This page explains how the MethodSpy behavior modifiers andReturn(), andRaise(),
 
 ### Miscellaneous topics
 
-### [Running within emacs] 
+### [Running within emacs] (https://github.com/iain-peddie/well-behaved-python/wiki/Running-within-Emacs)
+
+This page explains how to run a unit test session within emacs with error location using compile mode, and how to enhance compile mode to print test results in red, orange and green for failing, ignored and passing tests.
