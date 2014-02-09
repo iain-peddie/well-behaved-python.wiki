@@ -2,7 +2,7 @@
 
 ## Beyond the tutorial
 
-### [Creating and using custom expectations)(https://github.com/iain-peddie/well-behaved-python/wiki/Creating-and-using-custom-expectations)
+### [Creating and using custom expectations](https://github.com/iain-peddie/well-behaved-python/wiki/Creating-and-using-custom-expectations)
 
 This explains how to create a custom expectations class and use it in the standard syntax of expect(myType).myExpectationMethod()
 
