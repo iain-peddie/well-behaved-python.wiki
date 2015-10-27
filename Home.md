@@ -6,6 +6,10 @@
 
 This explains how to create a custom expectations class and use it in the standard syntax of expect(myType).myExpectationMethod()
 
+### [Numpy expectations](https://github.com/iain-peddie/well-behaved-python/wiki/Numpy-expectations)
+
+This shows a concrete demonstration of using custom expectations, that of a few toy expectations classes for asserting against numpy types. These are not comprehensive, and focused really on expectations that might be useful if using numpy to help with (nunmerical) vector analysis.
+
 ## Design decisions
 
 This section contains pages which explain the motivation behind several choices that have been made, and hopefully will makes some decisions and changes more clear
